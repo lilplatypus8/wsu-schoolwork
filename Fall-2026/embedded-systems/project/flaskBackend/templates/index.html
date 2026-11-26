@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ESP32 Weather Requests</title>
+  </head>
+  <body>
+    <h1>Weather Requests</h1>
+
+    <form id="weather-form">
+      <label for="city">City</label>
+      <input id="city" name="city" required />
+
+      <button type="submit">Queue for ESP32</button>
+      <button type="button" id="preview">Preview weather</button>
+    </form>
+
+    <h2>Queue status</h2>
+    <p id="status" role="status">Nothing queued yet.</p>
+
+    <h2>Weather from the Flask backend</h2>
+    <pre id="weather">No weather requested yet.</pre>
+
+    <script>
+      const form = document.querySelector("#weather-form");
+      const city = document.querySelector("#city");
+      const status = document.querySelector("#status");
+      const weather = document.querySelector("#weather");
+      const buttons = form.querySelectorAll("button");
+
+      async function sendRequest(path, output, format) {
+        if (!form.reportValidity()) return;
+
+        const value = city.value.trim();
+        if (value.length < 2) {
+          output.textContent = "Enter a city with at least two characters.";
+          return;
+        }
+
+        const query = new URLSearchParams({ city: value });
+        buttons.forEach((button) => (button.disabled = true));
+        output.textContent = "Sending…";
+
+        try {
+          const response = await fetch(`${path}?${query}`, {
+            cache: "no-store",
+          });
+
+          const data = await response.json();
+
+          if (!response.ok) {
+            throw new Error(data.error || `HTTP ${response.status}`);
+          }
+
+          output.textContent = format(data);
+        } catch (error) {
+          output.textContent = `Error: ${error.message}`;
+        } finally {
+          buttons.forEach((button) => (button.disabled = false));
+        }
+      }
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        sendRequest(
+          "/queue",
+          status,
+          (data) => `Queued on computer: ${data.message}`
+        );
+      });
+
+      document.querySelector("#preview").addEventListener("click", () => {
+        sendRequest(
+          "/weather",
+          weather,
+          (data) =>
+            `Temperature: ${data.temperature_f} °F\n` +
+            `Weather code: ${data.weather_code}`
+        );
+      });
+    </script>
+  </body>
+</html>

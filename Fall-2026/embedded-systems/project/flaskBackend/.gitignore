@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+
+# Python-generated cache files
+__pycache__/
+*.pyc
+
+# Local environment configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Test cache
+.pytest_cache
