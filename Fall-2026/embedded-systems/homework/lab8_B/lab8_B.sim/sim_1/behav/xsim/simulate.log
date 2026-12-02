@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+ a b cin | cout sum
+ 0 0 0 | 0 0
+ 0 0 1 | 0 1
+ 0 1 0 | 0 1
+ 0 1 1 | 1 0
+ 1 0 0 | 0 1
+ 1 0 1 | 1 0
+ 1 1 0 | 1 0
+ 1 1 1 | 1 1
+PASS: all 8 cases correct
+$finish called at time : 80 ns : File "C:/Users/Josiah/git-repos/wsu-schoolwork/Fall-2026/embedded-systems/homework/lab8_B/lab8_B.srcs/sim_1/new/tb_full_adder.v" Line 43

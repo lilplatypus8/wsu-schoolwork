@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1795717498">
+  <File Type="INIT-TIMING" Name="half_adder_timing_summary_init.rpt"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="half_adder_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="half_adder_utilization_routed.pb"/>
+  <File Type="PA-DCP" Name="half_adder.dcp"/>
+  <File Type="PLACE-CTRL" Name="half_adder_control_sets_placed.rpt"/>
+  <File Type="PA-TCL" Name="half_adder.tcl"/>
+  <File Type="PLACE-SIMILARITY" Name="half_adder_incremental_reuse_placed.rpt"/>
+  <File Type="REPORTS-TCL" Name="half_adder_reports.tcl"/>
+  <File Type="ROUTE-TIMING-PB" Name="half_adder_timing_summary_routed.pb"/>
+  <File Type="OPT-UTIL-PB" Name="half_adder_utilization_opted.pb"/>
+  <File Type="OPT-DCP" Name="half_adder_opt.dcp"/>
+  <File Type="OPT-DRC" Name="half_adder_drc_opted.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="half_adder_routed_bb.dcp"/>
+  <File Type="OPT-UTIL" Name="half_adder_utilization_opted.rpt"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="half_adder_methodology_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="half_adder.hwdef"/>
+  <File Type="OPT-TIMING" Name="half_adder_timing_summary_opted.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="half_adder_power_summary_routed.pb"/>
+  <File Type="OPT-RQA-PB" Name="half_adder_rqa_opted.pb"/>
+  <File Type="PWROPT-DCP" Name="half_adder_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="half_adder_drc_pwropted.rpt"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="half_adder.nts"/>
+  <File Type="PWROPT-TIMING" Name="half_adder_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="half_adder_placed.dcp"/>
+  <File Type="PLACE-IO" Name="half_adder_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="half_adder_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="half_adder_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="half_adder_utilization_placed.pb"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="half_adder_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="half_adder_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="half_adder_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="half_adder_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="half_adder_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="half_adder_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="half_adder_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="half_adder_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="half_adder_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-UTIL" Name="half_adder_utilization_routed.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="half_adder_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="half_adder_routed.dcp"/>
+  <File Type="ROUTE-DRC" Name="half_adder_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="half_adder_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="half_adder_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="half_adder_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="half_adder_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="half_adder_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="half_adder_power_routed.rpt"/>
+  <File Type="ROUTE-RQS-PB" Name="half_adder_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="half_adder_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="half_adder_route_status.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="half_adder_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="half_adder_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="half_adder_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="half_adder_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="half_adder_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="half_adder_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="half_adder_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="half_adder_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="half_adder_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="half_adder_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="half_adder_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="half_adder_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="half_adder_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="half_adder_bus_skew_postroute_physopted.rpx"/>
+  <File Type="NOC_SOLUTION_FILE" Name="half_adder.ncr"/>
+  <File Type="BG-BIT" Name="half_adder.bit"/>
+  <File Type="BG-XML" Name="half_adder.xml"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
+  <File Type="BG-BIN" Name="half_adder.bin"/>
+  <File Type="BITSTR-MSK" Name="half_adder.msk"/>
+  <File Type="BITSTR-RBT" Name="half_adder.rbt"/>
+  <File Type="BITSTR-NKY" Name="half_adder.nky"/>
+  <File Type="BITSTR-BMM" Name="half_adder_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="half_adder.mmi"/>
+  <File Type="PDI-FILE" Name="half_adder.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="half_adder_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="half_adder_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="half_adder.rcfi"/>
+  <File Type="CFI_FILE" Name="half_adder.cfi"/>
+  <File Type="RNPI_FILE" Name="half_adder.rnpi"/>
+  <File Type="RCDO-FILE" Name="half_adder.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="half_adder_markers.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="half_adder_markers.rcdo"/>
+  <File Type="BOOT_RNPI_FILE" Name="half_adder_boot.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="half_adder_boot_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="half_adder_pld.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="half_adder_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="half_adder_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="half_adder_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="half_adder_pld_unmask.rnpi"/>
+  <File Type="PL-RCDO-FILE" Name="half_adder_pld.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="half_adder_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="half_adder_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="half_adder_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="half_adder_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="half_adder_pld_unmask.rcdo"/>
+  <File Type="NPI_FILE" Name="half_adder.npi"/>
+  <File Type="RBD_FILE" Name="half_adder.rbd"/>
+  <File Type="MMI-FILE" Name="half_adder.mmi"/>
+  <File Type="BIF-FILE" Name="half_adder.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="half_adder_boot.bif"/>
+  <File Type="PL-BIF-FILE" Name="half_adder_pld.bif"/>
+  <File Type="LTX-FILE" Name="half_adder.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="half_adder_boot.ltx"/>
+  <File Type="PL-LTX-FILE" Name="half_adder_pld.ltx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="half_adder.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="half_adder.sysdef"/>
+  <File Type="BG-BGN" Name="half_adder.bgn"/>
+  <File Type="BG-DRC" Name="half_adder.drc"/>
+  <File Type="RDI-RDI" Name="half_adder.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="half_adder_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="half_adder_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/half_adder.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="half_adder"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/half_adder.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

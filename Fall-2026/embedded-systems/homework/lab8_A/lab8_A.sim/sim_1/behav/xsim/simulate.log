@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+ a b | carry sum
+ 0 0 | 0 0
+ 0 1 | 0 1
+ 1 0 | 0 1
+ 1 1 | 1 0
+PASS: all 4 cases correct
+$finish called at time : 40 ns : File "C:/Users/Josiah/git-repos/wsu-schoolwork/Fall-2026/embedded-systems/homework/lab8_A/lab8_A.srcs/sim_1/new/tb_half_adder.v" Line 42

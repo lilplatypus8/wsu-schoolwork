@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Nov 26 14:16:10 2026
+# Process ID         : 42416
+# Current directory  : C:/Users/Josiah/git-repos/wsu-schoolwork/Fall-2026/embedded-systems/homework/lab8_B/lab8_B.runs/synth_1
+# Command line       : vivado.exe -log full_adder.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source full_adder.tcl
+# Log file           : C:/Users/Josiah/git-repos/wsu-schoolwork/Fall-2026/embedded-systems/homework/lab8_B/lab8_B.runs/synth_1/full_adder.vds
+# Journal file       : C:/Users/Josiah/git-repos/wsu-schoolwork/Fall-2026/embedded-systems/homework/lab8_B/lab8_B.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-BN42HOB
+# Platform           : Windows 10
+# Operating System   : 19045
+# Processor Detail   : AMD Ryzen 5 5600X 6-Core Processor             
+# CPU Frequency      : 3700 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34282 MB
+# Swap memory        : 5100 MB
+# Total Virtual      : 39382 MB
+# Available Virtual  : 7330 MB
+#-----------------------------------------------------------
+source full_adder.tcl -notrace

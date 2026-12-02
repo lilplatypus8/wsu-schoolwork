@@ -1,0 +1,4 @@
+ERROR: Exception caught trying to open file C:\Users\Josiah\git-repos\wsu-schoolwork\Fall-2026\embedded-systems\homework\lab8_B\lab8_B.runs\impl_1/runme.log
+	Exception name: Error
+	Exception error code: 70
+	Exception message: Permission denied

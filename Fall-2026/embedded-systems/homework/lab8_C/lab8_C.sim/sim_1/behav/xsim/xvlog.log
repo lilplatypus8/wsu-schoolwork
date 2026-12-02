@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Josiah/git-repos/wsu-schoolwork/Fall-2026/embedded-systems/homework/lab8_C/lab8_C.srcs/sources_1/new/behav_adder4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module behav_adder4
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Josiah/git-repos/wsu-schoolwork/Fall-2026/embedded-systems/homework/lab8_C/lab8_C.srcs/sim_1/new/tb_adder4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_adder4

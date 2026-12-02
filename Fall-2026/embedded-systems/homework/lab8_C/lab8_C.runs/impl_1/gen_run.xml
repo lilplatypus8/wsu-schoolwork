@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1795734268">
+  <File Type="PA-TCL" Name="behav_adder4.tcl"/>
+  <File Type="REPORTS-TCL" Name="behav_adder4_reports.tcl"/>
+  <File Type="INIT-TIMING" Name="behav_adder4_timing_summary_init.rpt"/>
+  <File Type="OPT-DCP" Name="behav_adder4_opt.dcp"/>
+  <File Type="OPT-DRC" Name="behav_adder4_drc_opted.rpt"/>
+  <File Type="OPT-UTIL" Name="behav_adder4_utilization_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="behav_adder4_utilization_opted.pb"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="behav_adder4_methodology_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="behav_adder4.hwdef"/>
+  <File Type="OPT-TIMING" Name="behav_adder4_timing_summary_opted.rpt"/>
+  <File Type="OPT-RQA-PB" Name="behav_adder4_rqa_opted.pb"/>
+  <File Type="PWROPT-DCP" Name="behav_adder4_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="behav_adder4_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="behav_adder4_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="behav_adder4_placed.dcp"/>
+  <File Type="PLACE-IO" Name="behav_adder4_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="behav_adder4_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="behav_adder4_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="behav_adder4_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="behav_adder4_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="behav_adder4_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="behav_adder4_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="behav_adder4_timing_summary_placed.rpt"/>
+  <File Type="PLACE-RQA-PB" Name="behav_adder4_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="behav_adder4_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="behav_adder4_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="behav_adder4_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="behav_adder4_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="behav_adder4_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="behav_adder4_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="behav_adder4_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="behav_adder4_routed_bb.dcp"/>
+  <File Type="ROUTE-UTIL" Name="behav_adder4_utilization_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="behav_adder4_utilization_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="behav_adder4_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="behav_adder4_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="behav_adder4_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="behav_adder4_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="behav_adder4_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="behav_adder4_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="behav_adder4_power_routed.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="behav_adder4_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="behav_adder4_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="behav_adder4_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="behav_adder4_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="behav_adder4_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="behav_adder4_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="behav_adder4_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="behav_adder4_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="behav_adder4_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="behav_adder4_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="behav_adder4_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="behav_adder4_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-RQS-PB" Name="behav_adder4_rqs_routed.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="behav_adder4_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="behav_adder4_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="behav_adder4_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="behav_adder4_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="behav_adder4_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="behav_adder4_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="behav_adder4_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="behav_adder4_bus_skew_postroute_physopted.rpx"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="behav_adder4.nts"/>
+  <File Type="NOC_SOLUTION_FILE" Name="behav_adder4.ncr"/>
+  <File Type="BG-BIT" Name="behav_adder4.bit"/>
+  <File Type="BG-XML" Name="behav_adder4.xml"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
+  <File Type="BG-BIN" Name="behav_adder4.bin"/>
+  <File Type="BITSTR-MSK" Name="behav_adder4.msk"/>
+  <File Type="BITSTR-RBT" Name="behav_adder4.rbt"/>
+  <File Type="BITSTR-NKY" Name="behav_adder4.nky"/>
+  <File Type="BITSTR-BMM" Name="behav_adder4_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="behav_adder4.mmi"/>
+  <File Type="PDI-FILE" Name="behav_adder4.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="behav_adder4_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="behav_adder4_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="behav_adder4.rcfi"/>
+  <File Type="CFI_FILE" Name="behav_adder4.cfi"/>
+  <File Type="RNPI_FILE" Name="behav_adder4.rnpi"/>
+  <File Type="RCDO-FILE" Name="behav_adder4.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="behav_adder4_markers.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="behav_adder4_markers.rcdo"/>
+  <File Type="BOOT_RNPI_FILE" Name="behav_adder4_boot.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="behav_adder4_boot_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="behav_adder4_pld.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="behav_adder4_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="behav_adder4_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="behav_adder4_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="behav_adder4_pld_unmask.rnpi"/>
+  <File Type="PL-RCDO-FILE" Name="behav_adder4_pld.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="behav_adder4_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="behav_adder4_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="behav_adder4_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="behav_adder4_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="behav_adder4_pld_unmask.rcdo"/>
+  <File Type="NPI_FILE" Name="behav_adder4.npi"/>
+  <File Type="RBD_FILE" Name="behav_adder4.rbd"/>
+  <File Type="MMI-FILE" Name="behav_adder4.mmi"/>
+  <File Type="BIF-FILE" Name="behav_adder4.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="behav_adder4_boot.bif"/>
+  <File Type="PL-BIF-FILE" Name="behav_adder4_pld.bif"/>
+  <File Type="LTX-FILE" Name="behav_adder4.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="behav_adder4_boot.ltx"/>
+  <File Type="PL-LTX-FILE" Name="behav_adder4_pld.ltx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="behav_adder4.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="behav_adder4.sysdef"/>
+  <File Type="BG-BGN" Name="behav_adder4.bgn"/>
+  <File Type="BG-DRC" Name="behav_adder4.drc"/>
+  <File Type="RDI-RDI" Name="behav_adder4.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="behav_adder4_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="behav_adder4_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/behav_adder4.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lab8_B/lab8_B.srcs/sources_1/new/full_adder.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../lab8_A/lab8_A.srcs/sources_1/new/half_adder.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/ripple_adder4.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="behav_adder4"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/adder4.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>
